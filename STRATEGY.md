@@ -23,3 +23,7 @@ Length sits comfortably inside the 160-character gate, leaving the line
 short enough to feel like a tip rather than a paragraph. The program itself
 is intentionally boring: fixed copy, a gate check, and a read-back
 validation, so the only thing being judged is the line.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, within gate.
